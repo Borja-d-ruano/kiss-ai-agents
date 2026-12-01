@@ -1,0 +1,21 @@
+init:
+    installed_at: "2026-12-01T15:16:32Z"
+plugins:
+    enabled: []
+project:
+    intents:
+        problem: 'TODO: define the core problem'
+    languages:
+        - unknown
+tools:
+    selected:
+        - claude
+        - codex
+        - cursor
+    source:
+        languages: fallback
+        tools: flag
+ui:
+    language: es
+    source: default
+version: 1
